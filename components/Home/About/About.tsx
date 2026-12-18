@@ -46,14 +46,15 @@ const About = () => {
               technical innovation with practical and sustainable impact.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              Professionally, I work as an Engineering Support Specialist, where
-              I enhance operational efficiency, and I also enjoy building web
-              applications that solve real-world problems. Beyond my technical
-              roles, I actively participate in programs like the Sustainable
-              Energy Accelerator by AIIDEV Africa. I am always seeking to learn
-              and contribute to a greener future. I believe in using engineering
-              and technology to create systems that are not only efficient but
-              also environmentally friendly and equitable.
+              Professionally, I work in the Mechanical Maintenance Department at
+              Dangote Refinery, the world's largest single-train refinery,
+              keeping critical rotating equipment running reliably, and I also
+              enjoy building web applications that solve real-world problems.
+              Beyond my technical roles, I actively participate in programs like
+              the Sustainable Energy Accelerator by AIIDEV Africa. I am always
+              seeking to learn and contribute to a greener future. I believe in
+              using engineering and technology to create systems that are not
+              only efficient but also environmentally friendly and equitable.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               I am excited by projects that merge renewable energy, smart
@@ -120,7 +121,7 @@ const About = () => {
               </Link>{" "}
             </p>
           </div>
-          <div className="mt-7 flex flex-col gap-5 border-t-4 pt-4">
+          {/*  <div className="mt-7 flex flex-col gap-5 border-t-4 pt-4">
             <h3 className="text-2xl font-bold text-center">Hobbies</h3>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1  ">
               {hobbies.map((interest: string, index) => {
@@ -132,7 +133,7 @@ const About = () => {
                 );
               })}
             </ul>
-          </div>
+          </div> */}
 
           {/* Education */}
         </div>

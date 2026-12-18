@@ -1,13 +1,18 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 import { DiJavascript, DiPython } from "react-icons/di";
-import { FaGithub, FaLinkedin, FaLinkedinIn } from "react-icons/fa6";
+import {
+  FaGithub,
+  FaGoogleScholar,
+  FaLinkedin,
+  FaLinkedinIn,
+} from "react-icons/fa6";
 import { FcPlanner } from "react-icons/fc";
 import { FiTool } from "react-icons/fi";
 import { GiPipes } from "react-icons/gi";
 import { GrSystem } from "react-icons/gr";
 import { MdScience } from "react-icons/md";
 import { PiMicrosoftExcelLogo, PiPersonSimpleThrowLight } from "react-icons/pi";
-import { SiAutocad } from "react-icons/si";
+import { SiAutocad, SiGooglescholar } from "react-icons/si";
 
 export const contactInfo = [
   {
@@ -42,6 +47,11 @@ export const socialLinks = [
     href: "https://github.com/really-riel",
     label: "Github",
   },
+  {
+    icon: SiGooglescholar,
+    href: "https://scholar.google.com/citations?hl=en&user=B7Eo0xkAAAAJ",
+    label: "Google Scholar",
+  },
 ];
 export const footerSocialLinks = [
   {
@@ -60,10 +70,39 @@ export const footerSocialLinks = [
 export const Experience = [
   {
     type: "work",
+    title: "Engineering Trainee, Mechanical Maintenance Department",
+    company: "Dangote Refinery and Petrochemicals",
+    employmentType: "Trainee",
+    period: "Aug, 2026 - Present",
+    description:
+      "Maintained rotary and static equipments, including fault troubleshooting and overhauls",
+    Skills: [
+      "Rotating Equipment Maintenance",
+      "Troubleshooting",
+      "Precision Measurement",
+    ],
+  },
+  {
+    type: "work",
+    title: "Management Trainee, MEPF",
+    company: "Mar&Mor Engineering Services Limited",
+    employmentType: "Trainee",
+    period: "Jun, 2026 - Aug, 2026",
+    description:
+      "Trained in MEPF engineering and building services, with a focus on HVAC",
+    Skills: [
+      "HVAC Fundamentals",
+      "Cooling Load Estimation",
+      "Project Management",
+      "Quality Control",
+    ],
+  },
+  {
+    type: "work",
     title: "Engineering Support Specialist",
     company: "Guinness Nigeria",
     employmentType: "Contract",
-    period: "Nov, 2024. - Present",
+    period: "Nov, 2024. - Jan, 2026",
     description: "Performed maintenance tasks on bottle and can lines",
     Skills: ["SAP s/4 hana", "Maintenance Planning", "Machine Maintenance"],
   },
@@ -164,7 +203,7 @@ export const skills = [
         icon: FiTool,
       },
       {
-        name: "Pipeline Installion",
+        name: "Pipeline Installation",
         icon: GiPipes,
       },
     ],
@@ -264,6 +303,163 @@ export const GalleryData = [
 ];
 
 export const WorkExperienceData = [
+  {
+    type: "work",
+    title: "Engineering Trainee, Mechanical Maintenance Department",
+    company: "Dangote Refinery and Petrochemicals",
+    employmentType: "Full-time",
+    period: "Aug, 2026 - Present",
+    duties: [
+      "Maintained rotating equipment such as pumps and compressors by troubleshooting vibration and mechanical faults, replacing worn bearings, and carrying out equipment overhauls.",
+      "Carried out precision checks, such as shaft run-out tests and bearing clearance measurements, and supported seal and lubrication work to keep equipment reliable.",
+      "Followed plant safety rules and quality standards in all maintenance work, so equipment was returned to service safely and ready to run.",
+    ],
+    gallery: [
+      {
+        id: 1,
+        image: "/images/Dangote/Cleaned Strainer PM at DPRP.jpeg",
+        caption: "Strainer Cleaning (Preventive Maintenance)",
+      },
+      {
+        id: 2,
+        image: "/images/Dangote/Corrective Maintenace at DPRP.jpeg",
+        caption: "Corrective Maintenance",
+      },
+      {
+        id: 3,
+        image:
+          "/images/Dangote/Corrective Maintenace on Centrifugal Pump at DPRP.jpeg",
+        caption: "Corrective Maintenance on a Centrifugal Pump",
+      },
+      {
+        id: 4,
+        image: "/images/Dangote/Crane operations at DPRP.jpeg",
+        caption: "Crane Operations",
+      },
+      {
+        id: 5,
+        image: "/images/Dangote/Diaphragm pump PM.jpeg",
+        caption: "Diaphragm Pump Preventive Maintenance",
+      },
+      {
+        id: 6,
+        image:
+          "/images/Dangote/HSS Gearbox NDE bearing inspection  2 at DPRP.jpeg",
+        caption: "HSS Gearbox NDE Bearing Inspection",
+      },
+      {
+        id: 7,
+        image: "/images/Dangote/HSS Gearbox NDE bearing inspection .jpeg",
+        caption: "HSS Gearbox NDE Bearing Inspection",
+      },
+      {
+        id: 8,
+        image: "/images/Dangote/Me in Plant  2 at DPRP.jpeg",
+        caption: "Me in the Plant",
+      },
+      {
+        id: 9,
+        image: "/images/Dangote/Me in Plant  3 at DPRP.jpeg",
+        caption: "On Site at the Plant",
+      },
+      {
+        id: 10,
+        image: "/images/Dangote/Me in Plant at DPRP.jpeg",
+        caption: "At the Plant",
+      },
+      {
+        id: 11,
+        image: "/images/Dangote/PPU plant at DPRP.jpeg",
+        caption: "The PPU Plant",
+      },
+      {
+        id: 12,
+        image:
+          "/images/Dangote/TEAL tank replacement and spool connection at DPRP.jpeg",
+        caption: "TEAL Tank Replacement and Spool Connection",
+      },
+    ],
+  },
+  {
+    type: "work",
+    title: "Management Trainee, MEPF",
+    company: "Mar&Mor Engineering Services Limited",
+    employmentType: "Full-time",
+    period: "Jun, 2026 - Aug, 2026",
+    duties: [
+      "Took part in structured training in MEPF engineering and building services, with a focus on mechanical systems.",
+      "Studied HVAC fundamentals, including cooling load estimation, equipment selection, and duct and pipe layout.",
+      "Learned project management, quality control, and engineering design practices used on building services projects.",
+      "Prepared monthly training reports and attended departmental meetings.",
+    ],
+    gallery: [
+      {
+        id: 1,
+        image: "/images/Mar&Mor/Casset Unit 2 M&M.jpeg",
+        caption: "Cassette Unit Installation",
+      },
+      {
+        id: 2,
+        image: "/images/Mar&Mor/Casset Unit M&M.jpeg",
+        caption: "Cassette Unit",
+      },
+      {
+        id: 3,
+        image: "/images/Mar&Mor/Group pic_site_visit_M&M.jpeg",
+        caption: "Group Photo During Site Visit",
+      },
+      {
+        id: 4,
+        image: "/images/Mar&Mor/HVAC system Piping 2 M&M.jpeg",
+        caption: "HVAC System Piping",
+      },
+      {
+        id: 5,
+        image: "/images/Mar&Mor/HVAC system Piping M&M.jpeg",
+        caption: "HVAC Piping Layout",
+      },
+      {
+        id: 6,
+        image: "/images/Mar&Mor/Piping for MEPF M&M.jpeg",
+        caption: "MEPF Piping Works",
+      },
+      {
+        id: 7,
+        image: "/images/Mar&Mor/Project site _M&M.jpeg",
+        caption: "Project Site",
+      },
+      {
+        id: 8,
+        image: "/images/Mar&Mor/Site Visit at M&M.jpeg",
+        caption: "Site Visit",
+      },
+      {
+        id: 9,
+        image: "/images/Mar&Mor/Site visit M&M.jpeg",
+        caption: "Site Visit",
+      },
+      {
+        id: 10,
+        image: "/images/Mar&Mor/the ARK work site 2 M&M.jpeg",
+        caption: "The ARK Work Site",
+      },
+      {
+        id: 11,
+        image: "/images/Mar&Mor/The ARK work site M&M.jpeg",
+        caption: "The ARK Work Site",
+      },
+      {
+        id: 12,
+        image: "/images/Mar&Mor/Trainee group pic _M&M.jpeg",
+        caption: "Trainee Group Photo",
+      },
+      {
+        id: 13,
+        image: "/images/Mar&Mor/work site M&M.jpeg",
+        caption: "At the Work Site",
+      },
+    ],
+  },
   {
     type: "work",
     title: "Engineering Support Specialist",
@@ -472,19 +668,6 @@ export const WorkExperienceData = [
 
 export const researchWorks = [
   {
-    title: "Energetic Analysis of Stout Beer Production Processes",
-    period: "Ongoing",
-    description: "",
-    download: "",
-    images: [
-      {
-        id: 1,
-        image: "/images/Research/Stout beer production Flow chart.png",
-        caption: "Stout Beer Production Process Flowchart",
-      },
-    ],
-  },
-  {
     title:
       "Development of a Forced Convection Solar Cabinet Dryer with Thermal Energy Storage",
     period: "Completed",
@@ -615,5 +798,72 @@ export const SDGgoals = [
 
     description:
       "Supporting actions and technologies that help reduce environmental impact and combat climate change.",
+  },
+];
+
+export const publications = [
+  {
+    id: "fes2-solid-state-batteries",
+    status: "published", // "published" | "under-review"
+    title:
+      "Enhancing FeS2 Performance for All Solid-State Batteries Through Interface Engineering, Material Design, and Artificial Intelligence - A Review",
+    authors: [
+      "Otaigbe C. Anetor",
+      "Ravita Lamba",
+      "Peter P. Ikubanni",
+      "Adekunle A. Adeleke",
+      "Miracle C. Jude",
+      "Adeolu Adeyinka",
+      "Umeh C. Felix",
+      "Favour C. Ani",
+      "Maria D. Pius",
+      "Victor R. Akinmuyisitan",
+      "Michael A. Odunosho",
+      "Mendos Fidelis",
+      "Kenneth O. Madusha",
+      "Caleb C. Diobinma",
+      "Chidera A. Okafor",
+      "Victor C. Emezie",
+    ],
+    corresponding: "Otaigbe C. Anetor",
+    link: "https://doi.org/10.1007/s44373-026-00193-4",
+  },
+  {
+    id: "solar-cabinet-dryer-granite",
+    status: "under-review",
+    title:
+      "Design, Construction and No-Load Thermal Performance Evaluation of a Forced-Convection Solar Cabinet Dryer Integrated with Granite Sensible Heat Storage",
+    authors: [
+      "Adeolu Adeyinka",
+      "Mufutau A. Waheed",
+      "Chetachi Nwabueze",
+      "Ajibode G. Adebola",
+      "Precious-Joshua Elegbede",
+    ],
+    corresponding: "Adeolu Adeyinka",
+    link: null,
+  },
+  {
+    id: "hot-dip-galvanizing-review",
+    status: "under-review",
+    title:
+      "Hot-Dip Galvanizing of Ferrous Materials: A Review of Substrate Metallurgy, Interfacial Phase Formation, Coating Performance, and Emerging Technologies",
+    authors: [
+      "Otaigbe C. Anetor",
+      "Peter P. Ikubanni",
+      "Adeolu Adeyinka",
+      "Okoro E. Peter",
+      "Hassan Martha",
+      "Francis T. Ebony",
+      "Victor R. Akinmuyisitan",
+      "Stephen Chinaecherem",
+      "Kenneth O. Madusha",
+      "Chidera A. Okafor",
+      "Victor C. Emezie",
+      "Chisom Patrick",
+      "A.A. Adeleke",
+    ],
+    corresponding: "Otaigbe C. Anetor",
+    link: null,
   },
 ];
