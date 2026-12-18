@@ -1,4 +1,5 @@
 import React from "react";
+import { FaGoogleScholar } from "react-icons/fa6";
 import { IoLogoGithub, IoLogoLinkedin, IoLogoTwitter } from "react-icons/io5";
 
 const Footer = () => {
@@ -18,6 +19,13 @@ const Footer = () => {
           <a href="https://github.com/really-riel" target="_blank">
             {" "}
             <IoLogoGithub />
+          </a>
+          <a
+            href="https://scholar.google.com/citations?hl=en&user=B7Eo0xkAAAAJ"
+            target="_blank"
+          >
+            {" "}
+            <FaGoogleScholar />
           </a>
         </div>
       </div>
