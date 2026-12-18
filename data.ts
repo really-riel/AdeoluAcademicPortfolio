@@ -801,10 +801,25 @@ export const SDGgoals = [
   },
 ];
 
-export const publications = [
+// Add this to your data file (the one that exports `researchWorks`, imported as "@/data").
+// Every author is listed in the order printed on the paper. `corresponding` is the
+// corresponding author; the Research page adds the * next to that name automatically.
+
+export type PublicationStatus = "published" | "under-review";
+
+export interface Publication {
+  id: string;
+  status: PublicationStatus;
+  title: string;
+  authors: string[];
+  corresponding: string;
+  link: string | null;
+}
+
+export const publications: Publication[] = [
   {
     id: "fes2-solid-state-batteries",
-    status: "published", // "published" | "under-review"
+    status: "published",
     title:
       "Enhancing FeS2 Performance for All Solid-State Batteries Through Interface Engineering, Material Design, and Artificial Intelligence - A Review",
     authors: [

@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import SectionHeading from "../Helper/SectionHeading";
 import { Download, ExternalLink, ChevronDown } from "lucide-react";
 import { researchWorks, publications } from "@/data";
+import type { Publication, PublicationStatus } from "@/data";
 import { GoDotFill } from "react-icons/go";
 import PhotoCarousel from "../Helper/PhotoCarousel";
 import Image from "next/image";
@@ -13,21 +14,22 @@ const ME = "Adeolu Adeyinka";
 const COLLAPSED_COUNT = 3; // authors shown before "Show all"
 const COLLAPSE_ABOVE = 6; // only collapse lists longer than this
 
-const STATUS = {
-  published: {
-    label: "Published",
-    className:
-      "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
-  },
-  "under-review": {
-    label: "Under review",
-    className:
-      "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
-  },
-};
+const STATUS: Record<PublicationStatus, { label: string; className: string }> =
+  {
+    published: {
+      label: "Published",
+      className:
+        "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300",
+    },
+    "under-review": {
+      label: "Under review",
+      className:
+        "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300",
+    },
+  };
 
 // Renders "FeS2" with a proper subscript 2.
-const renderTitle = (title) => {
+const renderTitle = (title: string) => {
   const parts = title.split("FeS2");
   return parts.map((part, i) => (
     <React.Fragment key={i}>
@@ -41,7 +43,13 @@ const renderTitle = (title) => {
   ));
 };
 
-const Author = ({ name, corresponding }) => (
+const Author = ({
+  name,
+  corresponding,
+}: {
+  name: string;
+  corresponding: string;
+}) => (
   <span
     className={
       name === ME ? "font-semibold text-blue-900 dark:text-blue-300" : ""
@@ -52,9 +60,9 @@ const Author = ({ name, corresponding }) => (
   </span>
 );
 
-const PublicationCard = ({ pub }) => {
+const PublicationCard = ({ pub }: { pub: Publication }) => {
   const [expanded, setExpanded] = useState(false);
-  const status = STATUS[pub.status] ?? STATUS.published;
+  const status = STATUS[pub.status];
 
   const canCollapse = pub.authors.length > COLLAPSE_ABOVE;
   const myIndex = pub.authors.indexOf(ME);
